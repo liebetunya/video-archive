@@ -5,17 +5,17 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 334,
+    "items": 336,
     "category": {
-      "암웨이 관련": 225,
+      "암웨이 관련": 227,
       "일반 영상": 64,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 211,
+      "사업·강의": 212,
       "(none)": 109,
-      "제품설명": 14
+      "제품설명": 15
     },
     "metadata_failures": 0,
     "with_reviews": 253
@@ -9745,6 +9745,40 @@
       "description": "",
       "category": "일반 영상",
       "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "xM2OdtrSzzM",
+      "url": "https://www.youtube.com/watch?v=xM2OdtrSzzM",
+      "type": "watch",
+      "post_date": "2026-11-30",
+      "title": "'연세대 출신 하나은행 과장이 28세에 빚더미 안고 암웨이를 선택한 이유' 쌀표 성냥공장 망한 아들의 반전 인생",
+      "channel": "건강부자 길잡이",
+      "duration": 3763,
+      "upload_date": "2026-11-23",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "rxF6yuYLIlo",
+      "url": "https://www.youtube.com/watch?v=rxF6yuYLIlo",
+      "type": "watch",
+      "post_date": "2026-11-30",
+      "title": "[저속노화 콜라겐 추천] 피부 탄력부터 관절·모발 건강까지! 나이가 들수록 콜라겐이 꼭 필요한 이유",
+      "channel": "Suny Sky (써니 스카이) ACESKY (에이스스카이)",
+      "duration": 1060,
+      "upload_date": "2026-11-29",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "제품설명",
       "suggested_category": null,
       "tags": [],
       "reviews": []

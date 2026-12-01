@@ -18,7 +18,7 @@
       "제품설명": 15
     },
     "metadata_failures": 0,
-    "with_reviews": 253
+    "with_reviews": 254
   },
   "metadata_failures": [],
   "videos": [
@@ -9798,7 +9798,13 @@
       "subcategory": null,
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이한O님",
+          "text_masked": "조건이 아니다. 사랑의 힘을 어떻게 보는지가 중요하다. 스스로의 존재가치를 어떻게 정하느냐가 중요하다.\n\n목적을 이루기 위해 목표를 바꿀 수 있는가! 목표를 이루면 그다음은? 목적이 중요하다. 목적은 독특하고 나답고 비교하지 않아도 되는 것.\n\n능력은 남에게 기여할 때 깊어진다.",
+          "time": "2026-12-02T07:40:00"
+        }
+      ]
     },
     {
       "id": "KRPF-l_XrGo",

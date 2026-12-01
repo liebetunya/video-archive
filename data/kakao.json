@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 336,
+    "items": 337,
     "category": {
       "암웨이 관련": 227,
-      "일반 영상": 64,
+      "일반 영상": 65,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 212,
-      "(none)": 109,
+      "(none)": 110,
       "제품설명": 15
     },
     "metadata_failures": 0,
@@ -9779,6 +9779,23 @@
       "description": "",
       "category": "암웨이 관련",
       "subcategory": "제품설명",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "o5Fc0VUlUdc",
+      "url": "https://www.youtube.com/watch?v=o5Fc0VUlUdc",
+      "type": "watch",
+      "post_date": "2026-12-01",
+      "title": "🟣이 연설은 꼭 보세요! 강사 김미경이 강추한 역대급 명강연 - 언니의 따끈한 독설 따독",
+      "channel": "MKTV",
+      "duration": 1254,
+      "upload_date": "2026-11-15",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [],
       "reviews": []

@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 337,
+    "items": 338,
     "category": {
-      "암웨이 관련": 227,
+      "암웨이 관련": 228,
       "일반 영상": 65,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 212,
+      "사업·강의": 213,
       "(none)": 110,
       "제품설명": 15
     },
@@ -9810,6 +9810,23 @@
           "time": "2026-12-02T07:41:00"
         }
       ]
+    },
+    {
+      "id": "MpcrmGzADjQ",
+      "url": "https://www.youtube.com/watch?v=MpcrmGzADjQ",
+      "type": "watch",
+      "post_date": "2026-12-02",
+      "title": "26 11 30 대구 FOM 조창현 리더",
+      "channel": "SYNEST GROUP",
+      "duration": 4018,
+      "upload_date": "2026-11-29",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
     },
     {
       "id": "KRPF-l_XrGo",

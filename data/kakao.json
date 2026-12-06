@@ -5,17 +5,17 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 338,
+    "items": 340,
     "category": {
-      "암웨이 관련": 228,
+      "암웨이 관련": 230,
       "일반 영상": 65,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 213,
+      "사업·강의": 214,
       "(none)": 110,
-      "제품설명": 15
+      "제품설명": 16
     },
     "metadata_failures": 0,
     "with_reviews": 255
@@ -9833,6 +9833,40 @@
           "time": "2026-12-02T21:31:00"
         }
       ]
+    },
+    {
+      "id": "MElgnoFdJ28",
+      "url": "https://www.youtube.com/watch?v=MElgnoFdJ28",
+      "type": "watch",
+      "post_date": "2026-12-03",
+      "title": "10월 DBC 1주차 1교시 Q&A",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3529,
+      "upload_date": "2026-11-18",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "-slORL6PFLk",
+      "url": "https://www.youtube.com/watch?v=-slORL6PFLk",
+      "type": "watch",
+      "post_date": "2026-12-03",
+      "title": "[12월 암웨이] 놓치면 후회하는 역대급 신제품 & 면역 케어 프로모션 총정리!​찬바람 불 때 필수템! 12월 암웨이 신제품 & 한정수량 프로모션 혜택 정리",
+      "channel": "Suny Sky (써니 스카이) ACESKY (에이스스카이)",
+      "duration": 781,
+      "upload_date": "2026-12-02",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "제품설명",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
     },
     {
       "id": "KRPF-l_XrGo",

@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 340,
+    "items": 341,
     "category": {
-      "암웨이 관련": 230,
+      "암웨이 관련": 231,
       "일반 영상": 65,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 214,
+      "사업·강의": 215,
       "(none)": 110,
       "제품설명": 16
     },
@@ -9864,6 +9864,23 @@
       "description": "",
       "category": "암웨이 관련",
       "subcategory": "제품설명",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "_pLPSCaPumI",
+      "url": "https://www.youtube.com/watch?v=_pLPSCaPumI",
+      "type": "watch",
+      "post_date": "2026-12-04",
+      "title": "20살 때 사기당한 빚으로 월급 통장 차압당하던 아가씨가 수석 다이아몬드 달성한 반전 스토리",
+      "channel": "건강부자 길잡이",
+      "duration": 3092,
+      "upload_date": "2026-12-02",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
       "suggested_category": null,
       "tags": [],
       "reviews": []

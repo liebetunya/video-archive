@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 341,
+    "items": 342,
     "category": {
-      "암웨이 관련": 231,
+      "암웨이 관련": 232,
       "일반 영상": 65,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 215,
+      "사업·강의": 216,
       "(none)": 110,
       "제품설명": 16
     },
@@ -9877,6 +9877,23 @@
       "channel": "건강부자 길잡이",
       "duration": 3092,
       "upload_date": "2026-12-02",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "jSOUyUCOQf8",
+      "url": "https://www.youtube.com/watch?v=jSOUyUCOQf8",
+      "type": "watch",
+      "post_date": "2026-12-07",
+      "title": "9월 DBC 2주차 2교시 Nuts & Bolts 1",
+      "channel": "OFFICIAL_ EAGLEDREAM",
+      "duration": 3771,
+      "upload_date": "2026-11-18",
       "caption": null,
       "description": "",
       "category": "암웨이 관련",

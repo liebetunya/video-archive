@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 342,
+    "items": 343,
     "category": {
-      "암웨이 관련": 232,
+      "암웨이 관련": 233,
       "일반 영상": 65,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 216,
+      "사업·강의": 217,
       "(none)": 110,
       "제품설명": 16
     },
@@ -9894,6 +9894,23 @@
       "channel": "OFFICIAL_ EAGLEDREAM",
       "duration": 3771,
       "upload_date": "2026-11-18",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "mGQM9w7XykY",
+      "url": "https://youtu.be/mGQM9w7XykY",
+      "type": "watch",
+      "post_date": "2026-12-08",
+      "title": "[시장을 읽는 눈이 돈을 부른다!] 소비가 자산이 되는 회원제 쇼핑몰 비즈니스 비전 / 아마존 부럽지 않은 회원제 쇼핑몰? 시대의 트렌드 속에서 찾은 가장 확실한 암웨이 비전",
+      "channel": "Suny Sky (써니 스카이) ACESKY (에이스스카이)",
+      "duration": 1863,
+      "upload_date": "2026-12-06",
       "caption": null,
       "description": "",
       "category": "암웨이 관련",

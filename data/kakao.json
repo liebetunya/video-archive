@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 343,
+    "items": 345,
     "category": {
       "암웨이 관련": 233,
-      "일반 영상": 65,
+      "일반 영상": 67,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 217,
-      "(none)": 110,
+      "(none)": 112,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -9924,6 +9924,40 @@
           "time": "2026-12-09T00:28:00"
         }
       ]
+    },
+    {
+      "id": "wJuVjYAjm1I",
+      "url": "https://youtu.be/wJuVjYAjm1I",
+      "type": "watch",
+      "post_date": "2026-12-09",
+      "title": "AI시대 가장 ‘본질적’ 사업 아이템 발굴법 | 모두가 ‘1인 기업‘을 준비해야 할 때",
+      "channel": "라이프코드 LIFECODE",
+      "duration": 1228,
+      "upload_date": "2026-11-29",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "hh-Mjb9CXM4",
+      "url": "https://youtu.be/hh-Mjb9CXM4",
+      "type": "watch",
+      "post_date": "2026-12-09",
+      "title": "AI시대 그 놈의 ‘취향‘ - 찾는 법부터 돈으로 만드는 법까지.",
+      "channel": "라이프코드 LIFECODE",
+      "duration": 622,
+      "upload_date": "2026-12-06",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
     },
     {
       "id": "KRPF-l_XrGo",

@@ -42,7 +42,7 @@
     return new URL(DATA_ROOT + rel, document.baseURI);
   }
 
-  var KAKAO_CATS = ["암웨이 관련", "일반 영상", "영상 Q&A", "미분류"];
+  var KAKAO_CATS = ["암웨이 관련", "일반 영상", "미분류"];
   var KAKAO_VALID_CATS = KAKAO_CATS.concat(["소비자에게"]);
   var KAKAO_SUBS = ["제품설명", "사업·강의"];
   var CHANNEL_CATS = ["박주희북텔링", "최현홍북텔링", "화목한9시", "각오미팅", "제품설명", "박주희", "최현홍", "강의와미팅", "미분류"];
@@ -54,7 +54,6 @@
     { category: "암웨이 관련", subcategory: "제품설명", label: "암웨이 관련 · 제품설명" },
     { category: "암웨이 관련", subcategory: "사업·강의", label: "암웨이 관련 · 사업·강의" },
     { category: "일반 영상", subcategory: null, label: "일반 영상" },
-    { category: "영상 Q&A", subcategory: null, label: "영상 Q&A" },
     { category: "소비자에게", subcategory: null, label: "소비자에게" },
     { category: "미분류", subcategory: null, label: "미분류" },
   ];

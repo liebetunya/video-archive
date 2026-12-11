@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 345,
+    "items": 346,
     "category": {
       "암웨이 관련": 233,
-      "일반 영상": 67,
+      "일반 영상": 68,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 217,
-      "(none)": 112,
+      "(none)": 113,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -9951,6 +9951,23 @@
       "channel": "라이프코드 LIFECODE",
       "duration": 622,
       "upload_date": "2026-12-06",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "GWputZ8NDRY",
+      "url": "https://youtu.be/GWputZ8NDRY",
+      "type": "watch",
+      "post_date": "2026-12-11",
+      "title": "60년마다 반복되는 놀라운 역사, 2027년에 벌어질 일들",
+      "channel": "타로마스터정회도",
+      "duration": 643,
+      "upload_date": "2026-12-09",
       "caption": null,
       "description": "",
       "category": "일반 영상",

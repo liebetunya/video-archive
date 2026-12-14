@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 346,
+    "items": 347,
     "category": {
-      "암웨이 관련": 233,
+      "암웨이 관련": 234,
       "일반 영상": 68,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 217,
+      "사업·강의": 218,
       "(none)": 113,
       "제품설명": 16
     },
@@ -9975,6 +9975,29 @@
       "suggested_category": null,
       "tags": [],
       "reviews": []
+    },
+    {
+      "id": "UZh9MaHVgkI",
+      "url": "https://youtu.be/UZh9MaHVgkI",
+      "type": "watch",
+      "post_date": "2026-12-14",
+      "title": "엄마의 경험, 딸의 비전_이수빈,이승연,이원영 모녀🩷 (261212토)",
+      "channel": "생활의기준",
+      "duration": 4585,
+      "upload_date": "2026-12-12",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": [
+        {
+          "author_masked": "이한O님",
+          "text_masked": "엄마아빠같은 사람이 되고 싶은게 와이암웨이라니 ㅠㅠ 부모로서 들을 수 있는 최고의 찬사네요!\n\n나만의 비즈니스를 하는 게 정말 쉽지않구나.. 가장 부자인 사람들은 네트워크를 쌓으려고 한다. \n\n가족이 아닌 사람들까지도 가족이 되는 사업.\n\n매순간 나의 삶에 선택해야 하는 부분이 있다. 암웨이는 누군가를 도울 수 있다는 이유로 선택했다.\n\n돈만 버는게 아니라 시간을 버는 인생이 되자. \n\n안하면 없지만, 하면 있다!!",
+          "time": "2026-12-14T17:56:00"
+        }
+      ]
     },
     {
       "id": "KRPF-l_XrGo",

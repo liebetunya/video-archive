@@ -1,5 +1,43 @@
 [
   {
+    "id": "nGMYsrwIbvc",
+    "url": "https://youtu.be/nGMYsrwIbvc",
+    "date": "2026-12-14",
+    "duration": "55:17",
+    "title": "이박팸 9프로 달인_아세로라,소금,푸로틴(261214월)",
+    "category": "강의와미팅",
+    "book": null,
+    "speakers": [],
+    "auto_reason": "기본(강의와미팅)",
+    "suggested_category": null
+  },
+  {
+    "id": "UjaC2kdTvFE",
+    "url": "https://youtu.be/UjaC2kdTvFE",
+    "date": "2026-12-14",
+    "duration": "34:46",
+    "title": "부자아빠의 비즈니스 스쿨 72~73(261214월)",
+    "category": "박주희북텔링",
+    "book": "부자아빠의 비즈니스 스쿨",
+    "speakers": [],
+    "auto_reason": "책이름(부자아빠의 비즈니스 스쿨)",
+    "suggested_category": null
+  },
+  {
+    "id": "8aYvUDw1eYc",
+    "url": "https://youtu.be/8aYvUDw1eYc",
+    "date": "2026-12-12",
+    "duration": "36:49",
+    "title": "원뿔미팅 강서_STP_오한희리더(261212토)",
+    "category": "강의와미팅",
+    "book": null,
+    "speakers": [
+      "오한희"
+    ],
+    "auto_reason": "기본(강의와미팅)",
+    "suggested_category": null
+  },
+  {
     "id": "6oYPoMrARzU",
     "url": "https://youtu.be/6oYPoMrARzU",
     "date": "2026-12-11",

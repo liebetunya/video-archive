@@ -1,5 +1,31 @@
 [
   {
+    "id": "kPkB6my-kOw",
+    "url": "https://youtu.be/kPkB6my-kOw",
+    "date": "2026-12-15",
+    "duration": "9:03",
+    "title": "주방세제, 세탁세제 시연_(261215화)",
+    "category": "제품설명",
+    "book": null,
+    "speakers": [],
+    "auto_reason": "제품 키워드(세제 시연)",
+    "suggested_category": null
+  },
+  {
+    "id": "qzUIq3T1c50",
+    "url": "https://youtu.be/qzUIq3T1c50",
+    "date": "2026-12-15",
+    "duration": "35:16",
+    "title": "세제 이야기_강지연리더_화목한9시 (261215화)",
+    "category": "화목한9시",
+    "book": null,
+    "speakers": [
+      "강지연"
+    ],
+    "auto_reason": "제목에 화목한9시",
+    "suggested_category": null
+  },
+  {
     "id": "nGMYsrwIbvc",
     "url": "https://youtu.be/nGMYsrwIbvc",
     "date": "2026-12-14",
@@ -21,6 +47,18 @@
     "book": "부자아빠의 비즈니스 스쿨",
     "speakers": [],
     "auto_reason": "책이름(부자아빠의 비즈니스 스쿨)",
+    "suggested_category": null
+  },
+  {
+    "id": "UZh9MaHVgkI",
+    "url": "https://youtu.be/UZh9MaHVgkI",
+    "date": "2026-12-12",
+    "duration": "1:16:26",
+    "title": "엄마의 경험, 딸의 비전_이수빈,이승연,이원영 모녀 (261212토)",
+    "category": "강의와미팅",
+    "book": null,
+    "speakers": [],
+    "auto_reason": "기본(강의와미팅)",
     "suggested_category": null
   },
   {

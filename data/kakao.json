@@ -5,20 +5,20 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 347,
+    "items": 348,
     "category": {
       "암웨이 관련": 234,
-      "일반 영상": 68,
+      "일반 영상": 69,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 218,
-      "(none)": 113,
+      "(none)": 114,
       "제품설명": 16
     },
     "metadata_failures": 0,
-    "with_reviews": 256
+    "with_reviews": 257
   },
   "metadata_failures": [],
   "videos": [
@@ -10794,6 +10794,23 @@
       "caption": null,
       "description": "",
       "category": "소비자에게",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "qoBZDHoeHXo",
+      "url": "https://youtu.be/qoBZDHoeHXo",
+      "type": "watch",
+      "post_date": "2026-12-16",
+      "title": "이거 하나만 바꿔도 성공 운이 바뀝니다(ft.신수정 작가 1부)",
+      "channel": "Jun's economy lab",
+      "duration": 1530,
+      "upload_date": "2026-05-11",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
       "subcategory": null,
       "suggested_category": null,
       "tags": [],

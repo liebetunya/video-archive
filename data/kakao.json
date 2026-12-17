@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 348,
+    "items": 349,
     "category": {
-      "암웨이 관련": 234,
+      "암웨이 관련": 235,
       "일반 영상": 69,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 218,
+      "사업·강의": 219,
       "(none)": 114,
       "제품설명": 16
     },
@@ -10812,6 +10812,23 @@
       "description": "",
       "category": "일반 영상",
       "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "gUs3us2UUnE",
+      "url": "https://youtu.be/gUs3us2UUnE",
+      "type": "watch",
+      "post_date": "2026-12-17",
+      "title": "스타 마케터 출신 리더가 3,000만 원 기계 날리고 깨달은 유기농의 씁쓸한 진실과 '암웨이 3 0'의 비전",
+      "channel": "건강부자 길잡이",
+      "duration": 3119,
+      "upload_date": "2026-12-03",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
       "suggested_category": null,
       "tags": [],
       "reviews": []

@@ -18,7 +18,7 @@
       "제품설명": 16
     },
     "metadata_failures": 0,
-    "with_reviews": 257
+    "with_reviews": 258
   },
   "metadata_failures": [],
   "videos": [
@@ -10831,7 +10831,13 @@
       "subcategory": "사업·강의",
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이한O님",
+          "text_masked": "스토리의 값. 스토리가 탄탄한 사람의 몸값이 비싸다. 기업도 마찬가지.\n커뮤니티(팬덤)를 형성해야 한다.\n\nAi빅데이터 기반의 맞춤형 솔루션으로 나아갈 암웨이의 미래.\n\n만원이 무한대의 수익을 만들어낼 수 있는 일.\n\n제안의 시대. 스토리를 설계해서 제안을 하자.",
+          "time": "2026-12-17T23:30:00"
+        }
+      ]
     }
   ]
 }

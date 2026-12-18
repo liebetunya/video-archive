@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 349,
+    "items": 350,
     "category": {
-      "암웨이 관련": 235,
+      "암웨이 관련": 236,
       "일반 영상": 69,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 219,
+      "사업·강의": 220,
       "(none)": 114,
       "제품설명": 16
     },
@@ -10838,6 +10838,25 @@
           "time": "2026-12-17T23:30:00"
         }
       ]
+    },
+    {
+      "id": "PLDgJEJ42K4bM",
+      "url": "https://www.youtube.com/playlist?list=PLDgJEJ42K4bM",
+      "type": "playlist",
+      "post_date": "2026-12-18",
+      "title": "12월 18일",
+      "channel": "더불업 홍반장",
+      "duration": null,
+      "upload_date": null,
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [
+        "플레이리스트"
+      ],
+      "reviews": []
     }
   ]
 }

@@ -18,7 +18,7 @@
       "제품설명": 16
     },
     "metadata_failures": 0,
-    "with_reviews": 258
+    "with_reviews": 261
   },
   "metadata_failures": [],
   "videos": [
@@ -10854,7 +10854,13 @@
       "subcategory": null,
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이한O님",
+          "text_masked": "운명은 있다 없다보다 어떻게 받아들이냐가 중요. 운명은 결과가 아니라 규칙이다. 규칙을 어떻게 다뤄나갈 것인가가 중요.\n작은 변화만으로도 엄청난 큰 다른 결과를 일으킬 수 있다.\n배워서 바꿀 수 있는 부분을 바꿔보자.\n부러질 땐 미래에서 원인을 찾아보자.",
+          "time": "2026-12-19T00:39:00"
+        }
+      ]
     },
     {
       "id": "zALq0uXbcEQ",
@@ -10871,7 +10877,13 @@
       "subcategory": null,
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이한O님",
+          "text_masked": "2027년은 혼란이 정리되고 건강에 대해 돌아보는 한해로 예상. 연결의 해. 공공의 이익을 생각. 겸손한 자세로 연합하기.\n운해력을 키워서 내 주변에 일어나는 일을 그대로 받아들이는 것..",
+          "time": "2026-12-19T00:39:00"
+        }
+      ]
     },
     {
       "id": "s8Tw2_mxdOE",
@@ -10888,7 +10900,13 @@
       "subcategory": null,
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이한O님",
+          "text_masked": "자본주의를 살아가는 방법.\n인생을 바꿀 기회가 처음부터 기회의 모습으로 오지않는 경우가 많다.\n부자가 되는 것과, 가치있는 사람이 되는 것은 일지치하진 않는다. 돈으로 선택의 자유를 넓혀가고, 다른 사람에게도 그런 기회를 나눌 수 있는 사람이 되는 것. 가능성을 건네는 사람이 되는 것. 그것이 돈을 버는 가장 아름다운 이유.",
+          "time": "2026-12-19T00:39:00"
+        }
+      ]
     }
   ]
 }

@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 350,
+    "items": 352,
     "category": {
-      "암웨이 관련": 236,
-      "일반 영상": 69,
+      "암웨이 관련": 235,
+      "일반 영상": 72,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 220,
-      "(none)": 114,
+      "사업·강의": 219,
+      "(none)": 117,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -10840,22 +10840,54 @@
       ]
     },
     {
-      "id": "PLDgJEJ42K4bM",
-      "url": "https://www.youtube.com/playlist?list=PLDgJEJ42K4bM",
-      "type": "playlist",
+      "id": "RJQj1gleFeU",
+      "url": "https://youtu.be/RJQj1gleFeU",
+      "type": "watch",
       "post_date": "2026-12-18",
-      "title": "12월 18일",
-      "channel": "더불업 홍반장",
-      "duration": null,
+      "title": "12월 18일 1",
+      "channel": "MKTV 김미경TV",
+      "duration": 1184,
       "upload_date": null,
       "caption": null,
-      "description": "",
-      "category": "암웨이 관련",
-      "subcategory": "사업·강의",
+      "description": "🟣‘이것’ 아는 사람은 나쁜 운도 피해갑니다 - 신기율 작가 1부 ‘언니가 대신 물어볼게’",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
-      "tags": [
-        "플레이리스트"
-      ],
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "zALq0uXbcEQ",
+      "url": "https://youtu.be/zALq0uXbcEQ",
+      "type": "watch",
+      "post_date": "2026-12-18",
+      "title": "12월 18일 2",
+      "channel": "MKTV 김미경TV",
+      "duration": 1016,
+      "upload_date": null,
+      "caption": null,
+      "description": "🟣운명학에서 말하는 ‘끝난 인연’ 알아보는 법 - 신기율 작가 2부 ‘언니가 대신 물어볼게’",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "s8Tw2_mxdOE",
+      "url": "https://youtu.be/s8Tw2_mxdOE",
+      "type": "watch",
+      "post_date": "2026-12-18",
+      "title": "12월 18일 3",
+      "channel": "작가 송희구",
+      "duration": 607,
+      "upload_date": null,
+      "caption": null,
+      "description": "사소한 것을 바라보는 차이부터 시작됩니다",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
       "reviews": []
     }
   ]

@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 352,
+    "items": 353,
     "category": {
       "암웨이 관련": 235,
-      "일반 영상": 72,
+      "일반 영상": 73,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 219,
-      "(none)": 117,
+      "(none)": 118,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -10907,6 +10907,23 @@
           "time": "2026-12-19T00:39:00"
         }
       ]
+    },
+    {
+      "id": "DfmMncXWFvY",
+      "url": "https://youtu.be/DfmMncXWFvY",
+      "type": "watch",
+      "post_date": "2026-12-21",
+      "title": "AI가 풀어서 난리라는 '리만 가설'이 위대한 진짜 이유 ㅣ Ep. 책과사람 224 (김대식 교수 1부)",
+      "channel": "책과삶",
+      "duration": 1775,
+      "upload_date": "2026-12-17",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
     }
   ]
 }

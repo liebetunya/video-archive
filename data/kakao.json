@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 355,
+    "items": 356,
     "category": {
       "암웨이 관련": 237,
-      "일반 영상": 73,
+      "일반 영상": 74,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 221,
-      "(none)": 118,
+      "(none)": 119,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -10970,6 +10970,23 @@
           "time": "2026-12-24T00:33:00"
         }
       ]
+    },
+    {
+      "id": "AtsJbdi9oTU",
+      "url": "https://youtu.be/AtsJbdi9oTU",
+      "type": "watch",
+      "post_date": "2026-12-24",
+      "title": "망할수록 대박 날 수밖에 없는 사람들의 공통점.  2027년, 상위 1%만 살아남는 독서법 (고명환X하와이 대저택)",
+      "channel": "Hawaii's Palace",
+      "duration": 3118,
+      "upload_date": "2026-12-18",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
     }
   ]
 }

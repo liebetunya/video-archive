@@ -18,7 +18,19 @@
       "제품설명": 16
     },
     "metadata_failures": 0,
-    "with_reviews": 263
+    "with_reviews": 263,
+    "total": 356,
+    "by_category": {
+      "암웨이 관련": 233,
+      "일반 영상": 78,
+      "미분류": 2,
+      "소비자에게": 43
+    },
+    "by_subcategory": {
+      "사업·강의": 217,
+      "(none)": 123,
+      "제품설명": 16
+    }
   },
   "metadata_failures": [],
   "videos": [
@@ -4896,8 +4908,8 @@
       "upload_date": "2025-09-24",
       "caption": null,
       "description": "",
-      "category": "암웨이 관련",
-      "subcategory": "사업·강의",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [
         "고명환"
@@ -5851,8 +5863,8 @@
       "upload_date": "2026-05-04",
       "caption": null,
       "description": "",
-      "category": "암웨이 관련",
-      "subcategory": "사업·강의",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [
         "고명환"
@@ -6833,8 +6845,8 @@
       "upload_date": "2026-07-16",
       "caption": null,
       "description": "",
-      "category": "암웨이 관련",
-      "subcategory": "사업·강의",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [
         "고명환",
@@ -7157,8 +7169,8 @@
       "upload_date": "2026-07-29",
       "caption": null,
       "description": "",
-      "category": "암웨이 관련",
-      "subcategory": "사업·강의",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [
         "고명환",

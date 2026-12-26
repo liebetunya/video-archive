@@ -7,30 +7,18 @@
   "counts": {
     "items": 356,
     "category": {
-      "암웨이 관련": 237,
-      "일반 영상": 74,
-      "미분류": 2,
-      "소비자에게": 43
-    },
-    "subcategory": {
-      "사업·강의": 221,
-      "(none)": 119,
-      "제품설명": 16
-    },
-    "metadata_failures": 0,
-    "with_reviews": 263,
-    "total": 356,
-    "by_category": {
       "암웨이 관련": 233,
       "일반 영상": 78,
       "미분류": 2,
       "소비자에게": 43
     },
-    "by_subcategory": {
+    "subcategory": {
       "사업·강의": 217,
       "(none)": 123,
       "제품설명": 16
-    }
+    },
+    "metadata_failures": 0,
+    "with_reviews": 263
   },
   "metadata_failures": [],
   "videos": [

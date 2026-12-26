@@ -79,6 +79,12 @@
     clearQ: $("clear-q"),
     chips: $("chips"),
     subchips: $("subchips"),
+    side: $("side"),
+    sideToggle: $("side-toggle"),
+    sidePanel: $("side-panel"),
+    sideNav: $("side-nav"),
+    sideCurrent: $("side-current"),
+    sideTitle: $("side-title"),
     meta: $("result-meta"),
     note: $("save-note"),
     status: $("status"),
@@ -107,6 +113,7 @@
     query: "",
     category: "전체",
     sub: "전체",
+    sideOpen: false,
     shown: PAGE,
     selected: new Set(),
     expanded: new Set(),
@@ -892,6 +899,131 @@
     els.subchips.scrollLeft = subScroll;
   }
 
+  function bookNamesFor(items, category) {
+    var inCat = items.filter(function (item) { return item.category === category; });
+    var counts = countBy(inCat, "bookName");
+    var latest = Object.create(null);
+    inCat.forEach(function (item) {
+      var name = item.bookName || "기타";
+      if (!latest[name] || latest[name] < item.date) latest[name] = item.date;
+    });
+    var names = Object.keys(counts).filter(function (name) { return name !== "기타" && counts[name]; });
+    names.sort(function (a, b) {
+      if (latest[a] !== latest[b]) return latest[a] < latest[b] ? 1 : -1;
+      return a.localeCompare(b, "ko");
+    });
+    if (counts["기타"]) names.push("기타");
+    return { items: inCat, counts: counts, names: names };
+  }
+
+  function sideButton(label, count, current, onClick, sub) {
+    var button = h("button", {
+      type: "button",
+      class: sub ? "side-item side-sub" : "side-item",
+      "aria-current": current ? "true" : "false",
+      onClick: function () {
+        onClick();
+        closeSideOnMobile();
+      },
+    });
+    button.appendChild(h("span", { class: "side-name", text: label }));
+    if (count != null) button.appendChild(h("span", { class: "count", text: String(count) }));
+    return button;
+  }
+
+  function sideCurrentLabel() {
+    if (state.tab === "consumer") return "전체";
+    if (state.tab === "eagledream") return state.sub;
+    if (state.category === "전체") return "전체";
+    if (state.sub !== "전체") return state.category + " · " + state.sub;
+    return state.category;
+  }
+
+  function renderSide(items) {
+    if (!els.sideNav || PAGE_MODE === "coaching") return;
+    var scroll = els.sidePanel ? els.sidePanel.scrollTop : 0;
+    var frag = document.createDocumentFragment();
+    var tabName = { kakao: "더불업방 추천영상", channel: "직찍 강의", consumer: "소비자에게", eagledream: "이글드림" }[state.tab] || "카테고리";
+    if (els.sideTitle) els.sideTitle.textContent = tabName;
+    if (els.sideCurrent) els.sideCurrent.textContent = sideCurrentLabel();
+
+    if (state.tab === "consumer") {
+      var consumer = items.filter(isConsumerItem);
+      frag.appendChild(sideButton("전체", consumer.length, true, function () {}, false));
+    } else if (state.tab === "eagledream") {
+      var eagleCounts = countBy(items, "subcategory");
+      frag.appendChild(sideButton("전체", items.length, state.sub === "전체", function () { chooseSub("전체"); }, false));
+      EAGLE_SUBS.forEach(function (sub) {
+        frag.appendChild(sideButton(sub, eagleCounts[sub] || 0, state.sub === sub, function () { chooseSub(sub); }, false));
+      });
+    } else if (state.tab === "kakao") {
+      var kakao = items.filter(function (item) { return !isConsumerItem(item); });
+      var kCounts = countBy(kakao, "category");
+      frag.appendChild(sideButton("전체", kakao.length, state.category === "전체", function () { chooseCategory("전체"); }, false));
+      KAKAO_CATS.forEach(function (category) {
+        var active = state.category === category;
+        frag.appendChild(sideButton(category, kCounts[category] || 0, active && state.sub === "전체", function () {
+          chooseCategory(category);
+        }, false));
+        if (category === "암웨이 관련") {
+          var amway = kakao.filter(function (item) { return item.category === "암웨이 관련"; });
+          var subCounts = countBy(amway, "subcategory");
+          var group = h("div", { class: "side-group" });
+          KAKAO_SUBS.forEach(function (sub) {
+            group.appendChild(sideButton(sub, subCounts[sub] || 0, active && state.sub === sub, function () {
+              chooseCategorySub("암웨이 관련", sub);
+            }, true));
+          });
+          frag.appendChild(group);
+        }
+      });
+    } else {
+      var cCounts = countBy(items, "category");
+      var total = items.length;
+      frag.appendChild(sideButton("전체", total, state.category === "전체", function () { chooseCategory("전체"); }, false));
+      CHANNEL_CATS.forEach(function (category) {
+        var active = state.category === category;
+        frag.appendChild(sideButton(category, cCounts[category] || 0, active && state.sub === "전체", function () {
+          chooseCategory(category);
+        }, false));
+        if (isBookChipCategory(category)) {
+          var books = bookNamesFor(items, category);
+          var group = h("div", { class: "side-group" });
+          books.names.forEach(function (name) {
+            group.appendChild(sideButton(name, books.counts[name] || 0, active && state.sub === name, function () {
+              chooseCategorySub(category, name);
+            }, true));
+          });
+          if (active && state.sub !== "전체" && books.names.indexOf(state.sub) === -1) {
+            group.appendChild(sideButton(state.sub, 0, true, function () {}, true));
+          }
+          frag.appendChild(group);
+        }
+      });
+    }
+    els.sideNav.replaceChildren(frag);
+    if (els.sidePanel) els.sidePanel.scrollTop = scroll;
+  }
+
+  function chooseCategorySub(category, sub) {
+    state.category = category;
+    state.sub = sub;
+    state.shown = PAGE;
+    state.selected.clear();
+    render();
+  }
+
+  function setSideOpen(open) {
+    state.sideOpen = open;
+    if (!els.side) return;
+    els.side.classList.toggle("is-open", open);
+    if (els.sideToggle) els.sideToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  }
+
+  function closeSideOnMobile() {
+    if (window.matchMedia("(max-width: 860px)").matches) setSideOpen(false);
+  }
+
   function chooseCategory(category) {
     state.category = category;
     state.sub = "전체";
@@ -1112,6 +1244,7 @@
 
     var matched = searched();
     renderChips(matched);
+    renderSide(matched);
     var list = filtered(matched);
     var slice = list.slice(0, state.shown);
     var frag = document.createDocumentFragment();
@@ -1276,6 +1409,7 @@
     render();
   }
 
+  if (els.sideToggle) els.sideToggle.addEventListener("click", function () { setSideOpen(!state.sideOpen); });
   if (els.tabKakao) els.tabKakao.addEventListener("click", function () { setTab("kakao"); });
   if (els.tabChannel) els.tabChannel.addEventListener("click", function () { setTab("channel"); });
   if (els.tabConsumer) els.tabConsumer.addEventListener("click", function () { setTab("consumer"); });

@@ -916,14 +916,14 @@
     return { items: inCat, counts: counts, names: names };
   }
 
-  function sideButton(label, count, current, onClick, sub) {
+  function sideButton(label, count, current, onClick, sub, keepMobileOpen) {
     var button = h("button", {
       type: "button",
       class: sub ? "side-item side-sub" : "side-item",
       "aria-current": current ? "true" : "false",
       onClick: function () {
         onClick();
-        closeSideOnMobile();
+        if (!keepMobileOpen) closeSideOnMobile();
       },
     });
     button.appendChild(h("span", { class: "side-name", text: label }));
@@ -983,10 +983,12 @@
       frag.appendChild(sideButton("전체", total, state.category === "전체", function () { chooseCategory("전체"); }, false));
       CHANNEL_CATS.forEach(function (category) {
         var active = state.category === category;
-        frag.appendChild(sideButton(category, cCounts[category] || 0, active && state.sub === "전체", function () {
+        var hasBooks = isBookChipCategory(category);
+        var label = hasBooks ? category + (active ? " ▾" : " ▸") : category;
+        frag.appendChild(sideButton(label, cCounts[category] || 0, active && state.sub === "전체", function () {
           chooseCategory(category);
-        }, false));
-        if (isBookChipCategory(category)) {
+        }, false, hasBooks && !active));
+        if (hasBooks && active) {
           var books = bookNamesFor(items, category);
           var group = h("div", { class: "side-group" });
           books.names.forEach(function (name) {

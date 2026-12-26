@@ -514,7 +514,7 @@
   }
 
   async function loadVideoFile(path, mapFn) {
-    var res = await fetch(assetUrl(path));
+    var res = await fetch(assetUrl(path), { cache: "no-cache" });
     if (!res.ok) throw new Error("fetch");
     var json = await res.json();
     var videos = Array.isArray(json) ? json : json.videos;
@@ -1536,9 +1536,9 @@
     }
     try {
       var responses = await Promise.all([
-        fetch(assetUrl("data/kakao.json")),
-        fetch(assetUrl("data/channel.json")),
-        fetch(assetUrl("data/eagledream.json")),
+        fetch(assetUrl("data/kakao.json"), { cache: "no-cache" }),
+        fetch(assetUrl("data/channel.json"), { cache: "no-cache" }),
+        fetch(assetUrl("data/eagledream.json"), { cache: "no-cache" }),
       ]);
       if (!responses[0].ok || !responses[1].ok || !responses[2].ok) throw new Error("fetch");
       var kakaoJson = await responses[0].json();

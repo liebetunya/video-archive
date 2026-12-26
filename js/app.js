@@ -114,6 +114,7 @@
     category: "전체",
     sub: "전체",
     sideOpen: false,
+    bookMenuOpen: false,
     shown: PAGE,
     selected: new Set(),
     expanded: new Set(),
@@ -984,11 +985,12 @@
       CHANNEL_CATS.forEach(function (category) {
         var active = state.category === category;
         var hasBooks = isBookChipCategory(category);
-        var label = hasBooks ? category + (active ? " ▾" : " ▸") : category;
+        var booksOpen = hasBooks && active && state.bookMenuOpen;
+        var label = hasBooks ? category + (booksOpen ? " ▾" : " ▸") : category;
         frag.appendChild(sideButton(label, cCounts[category] || 0, active && state.sub === "전체", function () {
           chooseCategory(category);
-        }, false, hasBooks && !active));
-        if (hasBooks && active) {
+        }, false, hasBooks));
+        if (booksOpen) {
           var books = bookNamesFor(items, category);
           var group = h("div", { class: "side-group" });
           books.names.forEach(function (name) {
@@ -1027,8 +1029,20 @@
   }
 
   function chooseCategory(category) {
-    state.category = category;
-    state.sub = "전체";
+    if (isBookChipCategory(category)) {
+      if (state.category === category) {
+        state.bookMenuOpen = !state.bookMenuOpen;
+        state.sub = "전체";
+      } else {
+        state.category = category;
+        state.sub = "전체";
+        state.bookMenuOpen = true;
+      }
+    } else {
+      state.category = category;
+      state.sub = "전체";
+      state.bookMenuOpen = false;
+    }
     state.shown = PAGE;
     state.selected.clear();
     render();

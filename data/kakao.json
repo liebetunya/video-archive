@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 356,
+    "items": 357,
     "category": {
-      "암웨이 관련": 233,
+      "암웨이 관련": 234,
       "일반 영상": 78,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 217,
+      "사업·강의": 218,
       "(none)": 123,
       "제품설명": 16
     },
@@ -10984,6 +10984,23 @@
       "description": "",
       "category": "일반 영상",
       "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "2w2K42R3OjQ",
+      "url": "https://youtu.be/2w2K42R3OjQ",
+      "type": "watch",
+      "post_date": "2026-12-28",
+      "title": "[단순한 부업일까, 평생의 기회일까?] 60년 넘게 전 세계의 삶을 바꾼 힘, 혼자 아닌 함께 성장하는 암웨이의 비전",
+      "channel": "Suny Sky (써니 스카이) ACESKY (에이스스카이)",
+      "duration": 2085,
+      "upload_date": "2026-12-26",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
       "suggested_category": null,
       "tags": [],
       "reviews": []

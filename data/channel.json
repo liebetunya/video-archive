@@ -6211,5 +6211,20 @@
     "speakers": [],
     "auto_reason": "제품/건강강의 키워드(마이웰니스랩)",
     "suggested_category": null
+  },
+  {
+    "id": "9LKHmrBEiSs",
+    "url": "https://youtu.be/9LKHmrBEiSs",
+    "date": "2023-10-06",
+    "duration": "1:09:39",
+    "title": "고&성팀 이글드림그룹 OM 박주희리더님",
+    "channel": "고고상은",
+    "category": "박주희",
+    "book": null,
+    "speakers": [
+      "박주희"
+    ],
+    "auto_reason": "수동 추가",
+    "suggested_category": null
   }
 ]

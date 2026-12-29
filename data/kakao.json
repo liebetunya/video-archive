@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 357,
+    "items": 359,
     "category": {
       "암웨이 관련": 234,
-      "일반 영상": 78,
+      "일반 영상": 80,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 218,
-      "(none)": 123,
+      "(none)": 125,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -11001,6 +11001,40 @@
       "description": "",
       "category": "암웨이 관련",
       "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "YNYp1KhcLDw",
+      "url": "https://youtu.be/YNYp1KhcLDw",
+      "type": "watch",
+      "post_date": "2026-12-29",
+      "title": "최근에 'ㅇㄹ'이 온다? 금전운이 들어오는 신호입니다 (타로마스터 정회도)",
+      "channel": "김작가 TV",
+      "duration": 1390,
+      "upload_date": "2026-12-26",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "GlOHicBr6IM",
+      "url": "https://youtu.be/GlOHicBr6IM",
+      "type": "watch",
+      "post_date": "2026-12-29",
+      "title": "가장 멀리해야 할 사람 1순위, 오히려 운 막히고, 복 날아간다 (타로마스터 정회도)",
+      "channel": "김작가 TV",
+      "duration": 1438,
+      "upload_date": "2026-12-25",
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [],
       "reviews": []

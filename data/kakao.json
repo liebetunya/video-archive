@@ -5,15 +5,15 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 359,
+    "items": 360,
     "category": {
-      "암웨이 관련": 234,
+      "암웨이 관련": 235,
       "일반 영상": 80,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
-      "사업·강의": 218,
+      "사업·강의": 219,
       "(none)": 125,
       "제품설명": 16
     },
@@ -11035,6 +11035,23 @@
       "description": "",
       "category": "일반 영상",
       "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "o2YIereDoGE",
+      "url": "https://youtu.be/o2YIereDoGE",
+      "type": "watch",
+      "post_date": "2026-12-30",
+      "title": "세미나 게스트_김정임F.EDC_202612",
+      "channel": "One Team",
+      "duration": 3682,
+      "upload_date": "2026-12-23",
+      "caption": null,
+      "description": "",
+      "category": "암웨이 관련",
+      "subcategory": "사업·강의",
       "suggested_category": null,
       "tags": [],
       "reviews": []

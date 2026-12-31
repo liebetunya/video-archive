@@ -18,7 +18,7 @@
       "제품설명": 16
     },
     "metadata_failures": 0,
-    "with_reviews": 263
+    "with_reviews": 265
   },
   "metadata_failures": [],
   "videos": [
@@ -11071,7 +11071,13 @@
       "subcategory": null,
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이O조님",
+          "text_masked": "김승호\n설득은 긴 말이 필요없다.\n내가 그에게 어떤 이익을 줄수있는지 알려주고 그렇게 되게 한다.\n\n이 사람도 저 사람도\n결국은 같은 말..\n그러면 그게 답인가봐요.😊\n근데 들을때마다 '아하~~' 하고요😆",
+          "time": "2026-12-31T23:39:00"
+        }
+      ]
     },
     {
       "id": "_ylmBp5Prng",
@@ -11088,7 +11094,13 @@
       "subcategory": null,
       "suggested_category": null,
       "tags": [],
-      "reviews": []
+      "reviews": [
+        {
+          "author_masked": "이O조님",
+          "text_masked": "드로우앤드류\n내가 잘 안될 때에도 나를 대접했고\n난 잘될수밖에 없다고 확신했다\n자기존중감을 계속유지했더니\n신기한 일들이 일어났다\n\n이 사람도 저 사람도\n결국은 같은 말..\n그러면 그게 답인가봐요.😊\n근데 들을때마다 '아하~~' 하고요😆",
+          "time": "2026-12-31T23:39:00"
+        }
+      ]
     }
   ]
 }

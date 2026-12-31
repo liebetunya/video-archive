@@ -5,16 +5,16 @@
     "built_from": "metadata + captions + masked reviews; descriptions deferred"
   },
   "counts": {
-    "items": 360,
+    "items": 362,
     "category": {
       "암웨이 관련": 235,
-      "일반 영상": 80,
+      "일반 영상": 82,
       "미분류": 2,
       "소비자에게": 43
     },
     "subcategory": {
       "사업·강의": 219,
-      "(none)": 125,
+      "(none)": 127,
       "제품설명": 16
     },
     "metadata_failures": 0,
@@ -11052,6 +11052,40 @@
       "description": "",
       "category": "암웨이 관련",
       "subcategory": "사업·강의",
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "P45_YD9GbCA",
+      "url": "https://youtu.be/P45_YD9GbCA",
+      "type": "watch",
+      "post_date": "2026-12-31",
+      "title": "상대의 이익을 내 성공으로 바꾸는 협상의 기술",
+      "channel": "한국사장학교 TV",
+      "duration": null,
+      "upload_date": null,
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
+      "suggested_category": null,
+      "tags": [],
+      "reviews": []
+    },
+    {
+      "id": "_ylmBp5Prng",
+      "url": "https://youtu.be/_ylmBp5Prng",
+      "type": "watch",
+      "post_date": "2026-12-31",
+      "title": "2027년 대박 날 사람들에게 뜰 영상🍀",
+      "channel": "드로우앤드류",
+      "duration": null,
+      "upload_date": null,
+      "caption": null,
+      "description": "",
+      "category": "일반 영상",
+      "subcategory": null,
       "suggested_category": null,
       "tags": [],
       "reviews": []
